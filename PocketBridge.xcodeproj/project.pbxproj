@@ -1,0 +1,230 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* PocketBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* PocketBridgeApp.swift */; };
+		A10000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppModel.swift */; };
+		A10000000000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* ContentView.swift */; };
+		A10000000000000000000010 /* CameraControl in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000001 /* CameraControl */; };
+		A10000000000000000000011 /* DeviceDiscovery in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000002 /* DeviceDiscovery */; };
+		A10000000000000000000012 /* LiveView in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000003 /* LiveView */; };
+		A10000000000000000000013 /* PocketDevice in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000004 /* PocketDevice */; };
+		A10000000000000000000014 /* PocketProtocol in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000005 /* PocketProtocol */; };
+		A10000000000000000000015 /* PocketTransport in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000006 /* PocketTransport */; };
+		A10000000000000000000016 /* VideoPipeline in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000007 /* VideoPipeline */; };
+		A10000000000000000000017 /* VirtualCamera in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000008 /* VirtualCamera */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* PocketBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketBridgeApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000011 /* PocketBridge.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PocketBridge.entitlements; sourceTree = "<group>"; };
+		A20000000000000000000020 /* PocketBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PocketBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000010 /* CameraControl in Frameworks */,
+				A10000000000000000000011 /* DeviceDiscovery in Frameworks */,
+				A10000000000000000000012 /* LiveView in Frameworks */,
+				A10000000000000000000013 /* PocketDevice in Frameworks */,
+				A10000000000000000000014 /* PocketProtocol in Frameworks */,
+				A10000000000000000000015 /* PocketTransport in Frameworks */,
+				A10000000000000000000016 /* VideoPipeline in Frameworks */,
+				A10000000000000000000017 /* VirtualCamera in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* App Sources */,
+				A40000000000000000000003 /* App Configuration */,
+				A40000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* App Sources */ = {
+			isa = PBXGroup;
+			path = Sources/PocketBridgeApp;
+			sourceTree = "<group>";
+			children = (
+				A20000000000000000000001 /* PocketBridgeApp.swift */,
+				A20000000000000000000002 /* AppModel.swift */,
+				A20000000000000000000003 /* ContentView.swift */,
+			);
+		};
+		A40000000000000000000003 /* App Configuration */ = {
+			isa = PBXGroup;
+			path = App;
+			sourceTree = "<group>";
+			children = (
+				A20000000000000000000010 /* Info.plist */,
+				A20000000000000000000011 /* PocketBridge.entitlements */,
+			);
+		};
+		A40000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000020 /* PocketBridge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* PocketBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "PocketBridge" */;
+			buildPhases = (
+				A30000000000000000000002 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A30000000000000000000003 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = PocketBridge;
+			packageProductDependencies = (
+				B10000000000000000000001 /* CameraControl */,
+				B10000000000000000000002 /* DeviceDiscovery */,
+				B10000000000000000000003 /* LiveView */,
+				B10000000000000000000004 /* PocketDevice */,
+				B10000000000000000000005 /* PocketProtocol */,
+				B10000000000000000000006 /* PocketTransport */,
+				B10000000000000000000007 /* VideoPipeline */,
+				B10000000000000000000008 /* VirtualCamera */,
+			);
+			productName = PocketBridge;
+			productReference = A20000000000000000000020 /* PocketBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = { A50000000000000000000001 = { CreatedOnToolsVersion = 16.0; }; };
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "PocketBridge" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			knownRegions = (en, Base);
+			mainGroup = A40000000000000000000001;
+			packageReferences = (
+				B20000000000000000000001 /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = A40000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A50000000000000000000001 /* PocketBridge */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* PocketBridgeApp.swift in Sources */,
+				A10000000000000000000002 /* AppModel.swift in Sources */,
+				A10000000000000000000003 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A70000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = App/PocketBridge.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				EXCLUDED_ARCHS = x86_64;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pocketbridge.app;
+				PRODUCT_NAME = PocketBridge;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A70000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = App/PocketBridge.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				EXCLUDED_ARCHS = x86_64;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pocketbridge.app;
+				PRODUCT_NAME = PocketBridge;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject */ = {isa = XCConfigurationList; buildConfigurations = (A70000000000000000000001 /* Debug */, A70000000000000000000002 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget */ = {isa = XCConfigurationList; buildConfigurations = (A70000000000000000000001 /* Debug */, A70000000000000000000002 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B20000000000000000000001 /* XCLocalSwiftPackageReference "." */ = {isa = XCLocalSwiftPackageReference; relativePath = "."; };
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B10000000000000000000001 /* CameraControl */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = CameraControl; };
+		B10000000000000000000002 /* DeviceDiscovery */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = DeviceDiscovery; };
+		B10000000000000000000003 /* LiveView */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = LiveView; };
+		B10000000000000000000004 /* PocketDevice */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = PocketDevice; };
+		B10000000000000000000005 /* PocketProtocol */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = PocketProtocol; };
+		B10000000000000000000006 /* PocketTransport */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = PocketTransport; };
+		B10000000000000000000007 /* VideoPipeline */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = VideoPipeline; };
+		B10000000000000000000008 /* VirtualCamera */ = {isa = XCSwiftPackageProductDependency; package = B20000000000000000000001 /* XCLocalSwiftPackageReference "." */; productName = VirtualCamera; };
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}
