@@ -10,6 +10,8 @@ PocketBridge supports **macOS on Apple Silicon (arm64) only**. Intel Macs (x86_6
 
 ## Current status
 
+> **Development status:** A physical test device is no longer available, which makes further development and hardware validation difficult at this time.
+
 The app is beyond the initial skeleton. Pocket 4 discovery, GATT inspection,
 and app-level BLE pairing have been observed on hardware. Manual Wi-Fi
 credentials produced a Pocket 4 join-request-accepted response; this does not
